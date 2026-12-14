@@ -1,48 +1,35 @@
-# 🖼️ Smart Image Converter — Easy CV BD | স্মার্ট ইমেজ কনভার্টার অনলাইন
+# ছবি কনভার্টার অনলাইন — Smart Image Converter Bangladesh
 
-![Easy CV BD](https://img.shields.io/badge/Easy%20CV%20BD-Bangladesh-0a7d42) ![Bangla + English](https://img.shields.io/badge/Bangla%20%2B%20English-Guide-blue) ![README Only](https://img.shields.io/badge/README-Only%20Demo-orange) ![No Source Code](https://img.shields.io/badge/No-Source%20Code-red)
+আবেদন ফর্মে JPG চাইলে ছবি PNG, আবার ওয়েবসাইটের জন্য WEBP দরকার — ফরম্যাটের ঝামেলায় আটকে গেলে Easy CV BD-এর **Smart Image Converter** দিয়ে **JPG, PNG, WEBP, BMP ও TIFF**-এর মধ্যে যেকোনো ফরম্যাটে রূপান্তর করা যায়, quality ঠিক রেখে সাইজও কমানো যায়।
 
-**Convert image formats online** with the Easy CV BD smart image converter — JPG, PNG and other formats for Bangladesh job, admission and office use.
+👉 **[ছবির ফরম্যাট বদলান](https://easycvbd.com/tools/smart-image-converter.php)**
 
-**Easy CV BD স্মার্ট ইমেজ কনভার্টার দিয়ে অনলাইনে ছবির ফরম্যাট রূপান্তর করুন** — বাংলাদেশে চাকরি, ভর্তি ও অফিস কাজের জন্য JPG, PNGসহ বিভিন্ন ফরম্যাট।
+## টুলটিতে যা আছে
 
-> ✅ Public demo/SEO guide only — README only, no source code. / শুধু পাবলিক ডেমো/SEO গাইড — শুধু README, সোর্স কোড নেই।
+- **পাঁচ ফরম্যাটে রূপান্তর** — JPG, PNG, WEBP, BMP ও TIFF; যেকোনোটি থেকে যেকোনোটিতে
+- **Quality ও সাইজ নিয়ন্ত্রণ** — ছবির মান ঠিক রেখে ফাইল সাইজ কমানো যায়, আবেদনের সীমার মধ্যে আনতে সুবিধা
+- **Resolution বজায় রাখা** — ছবি ঝাপসা না করে optimize হয়
+- **Drag & drop upload** — ছবি টেনে এনে ছেড়ে দিলেই বা ক্লিক করে সিলেক্ট করলেই কাজ শুরু
+- **লগইন লাগে না** — মোবাইল বা কম্পিউটার থেকে সরাসরি রূপান্তর ও download
 
-## 🔗 Links / লিংক
+## কোথায় কাজে লাগে
 
-| Item | Link |
-|---|---|
-| 👉 Live tool / লাইভ টুল | https://easycvbd.com/tools/smart-image-converter.php |
-| 🛠️ All tools / সব টুল | https://easycvbd.com/tools.php |
-| 🏠 Main site / মূল সাইট | https://easycvbd.com/ |
+চাকরির আবেদনে নির্দিষ্ট ফরম্যাটের ছবি, ওয়েবসাইটের জন্য হালকা WEBP ছবি, social media পোস্ট ও অফিসের ডকুমেন্ট — যেখানে ছবির ফরম্যাট বা সাইজ মেলানো দরকার।
 
-## ✨ Features / 🇧🇩 ফিচারসমূহ
+## কীভাবে ব্যবহার করবেন
 
-| English | বাংলা |
-|---|---|
-| Image format conversion | ছবির ফরম্যাট রূপান্তর |
-| Job, admission & office images | চাকরি, ভর্তি ও অফিসের ছবি |
-| Download-ready image | ডাউনলোড-রেডি ছবি |
-| Mobile & computer friendly | মোবাইল ও কম্পিউটারে চলে |
+1. বক্সে ছবি ড্রপ করুন বা ক্লিক করে upload করুন।
+2. আউটপুট ফরম্যাট (JPG, PNG বা WEBP) বেছে নিন।
+3. দরকার হলে quality/সাইজ ঠিক করে **Download** করুন।
 
-## 📝 How to use / কীভাবে ব্যবহার করবেন
+## সাধারণ প্রশ্ন
 
-1. 👉 Open the live tool. / লাইভ টুল খুলুন।
-2. 📤 Upload image, choose format. / ছবি আপলোড করে ফরম্যাট বেছে নিন।
-3. 📥 Convert and download. / রূপান্তর করে ডাউনলোড করুন।
+**ছবির সাইজ কমানো যাবে?**
+হ্যাঁ, quality ঠিক করে ফাইল সাইজ কমানো যায় — আবেদনের সীমার মধ্যে আনতে উপযোগী।
 
-## 🖼️ Screenshot / স্ক্রিনশট
+**Background সরাতেও হবে?**
+[Background Remover](https://easycvbd.com/tools/image-bg-remover.php) দিয়ে transparent ছবি তৈরি করুন।
 
-Screenshot placeholder: live tool above; no screenshot file or source code here. / স্ক্রিনশট প্লেসহোল্ডার: লাইভ টুল উপরে; এখানে স্ক্রিনশট ফাইল বা সোর্স কোড নেই।
+---
 
-## 🔑 Keywords / কিওয়ার্ড
-
-`smart image converter` · `image format converter bangladesh` · `স্মার্ট ইমেজ কনভার্টার` · `ছবি ফরম্যাট রূপান্তর` · `easycvbd`
-
-## ❓ FAQ / সাধারণ প্রশ্ন
-
-| Question | প্রশ্ন | Answer / উত্তর |
-|---|---|---|
-| Free to start? | ফ্রি কি? | ✅ Yes, in the browser. / হ্যাঁ, ব্রাউজারেই। |
-| Which formats? | কোন ফরম্যাট? | 🖼️ As offered in the tool. / টুলের অপশন অনুযায়ী। |
-| Source code? | সোর্স কোড আছে কি? | ❌ No, README-only demo. / না, শুধু README ডেমো। |
+*Easy CV BD — image converter, CV ও design tools: [easycvbd.com](https://easycvbd.com/)*
